@@ -6,3 +6,5 @@ Projektni zadatak se sastoji od proračuna vratila i ležajeva sukladno zadanim 
 Detaljni tok proračuna je izrađen u [LaTeX](http://lmgtfy.com/?q=LaTeX) te kompajliran u .pdf dokument.  
 [PDF verzija proračuna s nacrtom](https://github.com/KristijanCetina/ElementiStrojeva2_ProjektniZadatak/blob/master/ProjektniZadatak_KristijanCetina.pdf)
 
+Za sve problema ne koje naiđete slobodno ih prijavite na [Issues tabu](https://github.com/KristijanCetina/ElementiStrojeva2_ProjektniZadatak/issues)  
+
